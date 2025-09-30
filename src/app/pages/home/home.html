@@ -1,0 +1,14 @@
+<h1>Home Page</h1>
+
+<h3>Traditional: {{traditionalProperty}}</h3>
+<h3>Reactive: {{reactiveProperty()}}</h3>
+
+<button (click)="changeReactive()">
+  Update Reactive
+</button>
+
+<button (click)="changeTraditional()">
+  Update Traditional
+</button>
+
+<app-title [title]="traditionalProperty"></app-title>
